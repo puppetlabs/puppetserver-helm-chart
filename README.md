@@ -1,5 +1,8 @@
 # HELM Chart for Puppet Server
 
+## Notice
+As of 12/10/2026 this repository is archived and read-only. It is no longer maintained and will receive no further updates, bug fixes, or security patches.
+
 ## Introduction
 
 This chart bootstraps Puppet Server and its components on a Kubernetes cluster using the Helm package manager.
